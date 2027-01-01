@@ -55,7 +55,7 @@ main {
     background-size: cover; 
     background-repeat: no-repeat;
     background-position: bottom;
-    margin:50px;
+    margin:30px;
 }
 
 .hero {
@@ -88,8 +88,9 @@ main h1 {
 }
 
 .hero img {
-    width: 220px;
+    width: 500px;
     margin-left:100px;
+    margin-top:20px;
 }
 
 .archive {
