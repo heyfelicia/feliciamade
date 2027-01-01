@@ -185,6 +185,10 @@ footer {
         margin: 30px;
     }
 
+    main h1 {
+        font-size: 60px;
+    }
+
     .archive {
         margin: 80px 40px;
     }
@@ -209,7 +213,7 @@ footer {
     }
 
     nav .site-title {
-        font-size: 25px;
+        font-size: 30px;
     }
 
     nav ul {
@@ -219,7 +223,7 @@ footer {
     }
 
     nav a {
-        font-size: 12px;
+        font-size: 16px;
     }
 
     main {
@@ -230,8 +234,9 @@ footer {
     }
 
     main h1 {
-        font-size: 34px;
+        font-size: 50px;
         line-height: 1.2;
+        text-align: center;
     }
 
     .hero {
@@ -244,7 +249,7 @@ footer {
     }
 
     .view-work {
-        font-size: 12px;
+        font-size: 16px;
     }
 
     .button {
@@ -254,7 +259,7 @@ footer {
     }
 
     .archive {
-        margin: 60px 20px;
+        margin: 60px 30px;
     }
 
     .archive-header {
@@ -265,7 +270,7 @@ footer {
     }
 
     .archive-headline {
-        font-size: 32px;
+        font-size: 36px;
         margin: 0;
     }
 
@@ -275,12 +280,12 @@ footer {
     }
 
     .categories a {
-        font-size: 12px;
+        font-size: 16px;
     }
 
     .projects {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 30px;
     }
 
     .projects article {
